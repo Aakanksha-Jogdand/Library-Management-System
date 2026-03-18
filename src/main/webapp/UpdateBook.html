@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Book</title>
+    <style>
+    body
+{
+ background-image: url("https://tse3.mm.bing.net/th?id=OIP.eXw1Dh5243OrbdbeJzFyDwHaEK&pid=Api&P=0&h=180");
+   background-repeat: no-repeat;
+            background-size: cover;
+}
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        form {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 400px;
+            box-sizing: border-box;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+
+        a {
+            display: inline-block;
+            text-align: center;
+            margin-top: 10px;
+            font-size: 14px;
+            color: #007BFF;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        label {
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<form action="updatebook" method="post">
+    <label for="bookid">BookId:</label>
+    <input type="text" id="bookid" name="bookid" required><br>
+
+    <label for="ubookname">Updated Book Name:</label>
+    <input type="text" id="ubookname" name="ubookname" required><br>
+
+    <label for="ubookauthorname">Updated Book Author Name:</label>
+    <input type="text" id="ubookauthorname" name="ubookauthorname" required><br>
+
+    <label for="ubookprice">Updated Book Price:</label>
+    <input type="text" id="ubookprice" name="ubookprice" required><br>
+
+    <label for="ubookqty">Updated Book Quantity:</label>
+    <input type="text" id="ubookqty" name="ubookqty" required><br>
+
+    <input type="submit" value="Update"><br>
+
+    <a href="loginSuccess.jsp">Go to Dashboard</a>
+</form>
+
+</body>
+</html>

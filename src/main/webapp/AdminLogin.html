@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Login</title>
+<style>
+body
+{
+ background-image: url("https://tse3.mm.bing.net/th?id=OIP.eXw1Dh5243OrbdbeJzFyDwHaEK&pid=Api&P=0&h=180");
+   background-repeat: no-repeat;
+            background-size: cover;
+}
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+    }
+
+    .container {
+        background-color: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        width: 300px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 400px; /* Added fixed height */
+    }
+
+    h2 {
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+    form {
+        flex-grow: 1; /* Allows form to take available space */
+    }
+
+    label {
+        font-size: 14px;
+        margin-bottom: 6px;
+        display: block;
+        color: #333;
+    }
+
+    input[type="text"], input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0 16px 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+        font-size: 14px;
+    }
+
+    input[type="submit"] {
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        padding: 12px;
+        width: 100%;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #45a049;
+    }
+
+    a {
+        color: #007BFF;
+        text-decoration: none;
+        margin-top: 10px;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h2>Admin Login</h2>
+    <form action="admLogin" method="post">
+        <label for="aname">Admin Name:</label>
+        <input type="text" id="aname" name="aname" required><br>
+        
+        <label for="apwd">Admin Password:</label>
+        <input type="password" id="apwd" name="apwd" required><br>
+        
+        <input type="submit" value="Login">
+    </form>
+    <a href="AdminRegister.html">Register as Admin</a>
+</div>
+</body>
+</html>

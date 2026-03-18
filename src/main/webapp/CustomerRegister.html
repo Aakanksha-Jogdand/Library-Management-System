@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>CustomerRegister</title>
+</head>
+<style>
+.option{
+width:90px;
+}
+</style>
+<body>
+<div style="width:50%; height:500px; box-shadow:5px; margin:auto;">
+<form action="custRegister" method="post" style="border:solid; width:50%; height:650px; padding:10px;">
+<h2 Style="text-align:center;"><b>Create Your Library Account</b></h2>
+<label>CustomerID:</label>
+<input type="number" name="cid" placeholder="Auto-generated Id" style="width:90%; height:5%; border-radius:5px;">
+<br>
+<br>
+<label>Full Name:</label>
+<input type="text" name="fullname" placeholder="Enter your Full Name:" style="width:90%; height:5%; border-radius:5px;">
+<br>
+<br>
+<label>Date Of Birth:</label>
+<input type="date" name="dob" placeholder="dd-mm-yyyy" style="width:90%; height:5%; border-radius:5px;">
+<br>
+<br>
+<label>Gender:</label><br>
+<select name="gender" id="gender" style="width:90%; height:5%; border-radius:5px;">
+        <option value="s">Select Gender</option>
+        <option value="f">Female</option>
+        <option value="m">Male</option>
+</select>
+<br>
+<br>
+<label>Address:</label>
+<input type="text" name="address" placeholder="Enter your Address" style="width:90%; height:10%; border-radius:5px;">
+<br>
+<br>
+ <label>Phone Number:</label>
+ <input type="number" name="phno" placeholder="Enter your Phone Number" style="width:90%; height:5%; border-radius:5px;">
+ <br>
+ <br>
+ <label>Email Address:</label>
+ <input type="email" name="email" placeholder="Enter your Email Address" style="width:90%; height:5%; border-radius:5px;">
+ <br>
+ <br>
+ <input type="submit" value="Register" style=" color:white; background-color:green; border-radius:5px;width:90%; height:5%;">
+</form>
+</div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Register</title>
+<style>
+body
+{
+ background-image: url("https://tse3.mm.bing.net/th?id=OIP.eXw1Dh5243OrbdbeJzFyDwHaEK&pid=Api&P=0&h=180");
+   background-repeat: no-repeat;
+            background-size: cover;
+}
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .container {
+        background-color: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        width: 300px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    h2 {
+        color: #333;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    label {
+        font-size: 14px;
+        margin-bottom: 6px;
+        display: block;
+        color: #333;
+    }
+
+    input[type="text"], input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0 16px 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+        font-size: 14px;
+    }
+
+    input[type="submit"] {
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        padding: 12px;
+        width: 100%;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #45a049;
+    }
+
+    a {
+        display: inline-block;
+        margin-top: 10px;
+        color: #007BFF;
+        text-decoration: none;
+        text-align: center;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h2>Admin Register</h2>
+    <form action="admRegister" method="post">
+        <label for="aname">Admin Name:</label>
+        <input type="text" id="aname" name="aname" required><br>
+        
+        <label for="apass">Admin Password:</label>
+        <input type="password" id="apass" name="apass" required><br>
+        
+        <label for="afname">Admin First Name:</label>
+        <input type="text" id="afname" name="afname" required><br>
+        
+        <label for="alname">Admin Last Name:</label>
+        <input type="text" id="alname" name="alname" required><br>
+        
+        <label for="amailid">Admin Email:</label>
+        <input type="text" id="amailid" name="amailid" required><br>
+        
+        <label for="aphno">Admin Phone Number:</label>
+        <input type="text" id="aphno" name="aphno" required><br>
+        
+        <input type="submit" value="Register">
+    </form>
+    <a href="AdminLogin.html">Already an Admin? Login here</a>
+</div>
+</body>
+</html>
